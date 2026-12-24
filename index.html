@@ -73,7 +73,7 @@ h1 .accent{color:var(--green)}
   pointer-events:none;will-change:transform}
 .route-marker svg{width:24px;height:24px}
 .route-marker .ic-train{display:none}
-.route-marker.train .ic-bus{display:none}
+.route-marker.train .ic-van{display:none}
 .route-marker.train .ic-train{display:block}
 
 /* ---------- DAY DIVIDER ---------- */
@@ -265,10 +265,10 @@ footer p{margin:0 auto;max-width:88ch}
   <span class="date-pill">28–30 DESEMBER 2026 · 3 HARI 2 MALAM</span>
   <h1>Road Tour <span class="accent">Liburan</span></h1>
   <p class="route-names">Banjar<span class="arr">→</span>Purwokerto<span class="arr">→</span>Solo<span class="arr">→</span>Semarang</p>
-  <p class="sub">Satu jalur perjalanan menurun untuk <b>2 dewasa + 1 anak usia 3 tahun</b>: bus, dua wisata, dua kereta — dan dua hotel yang masih kosong. Ikuti garis rutenya dari atas sampai tiba di Semarang.</p>
+  <p class="sub">Satu jalur perjalanan menurun untuk <b>2 dewasa + 1 anak usia 3 tahun</b>: mini bus, dua wisata, dua kereta — dan dua hotel yang masih kosong. Ikuti garis rutenya dari atas sampai tiba di Semarang.</p>
   <div class="pills">
-    <span class="pill">2 dewasa + 1 anak 3 thn · Transport + wisata <b>Rp1.396.000</b></span>
-    <span class="pill">Transport saja <b>Rp1.191.000</b> (Rp397.000/orang)</span>
+    <span class="pill">2 dewasa + 1 anak 3 thn · Transport + wisata <b>Rp1.406.000</b></span>
+    <span class="pill">Transport saja <b>Rp1.201.000</b> untuk bertiga</span>
     <span class="pill warn">Belum dibooking — masih rencana</span>
     <span class="pill warn">Hotel belum dipilih</span>
     <span class="pill"><button type="button" data-open="ringkasan">Ringkasan rute &amp; budget →</button></span>
@@ -283,7 +283,7 @@ footer p{margin:0 auto;max-width:88ch}
     <path class="route-progress" id="routeProgress" d="M200,-20 C268,140 132,300 200,470 C268,640 132,800 200,970 C268,1140 132,1300 200,1470 C262,1625 140,1780 200,2020"/>
   </svg>
   <div class="route-marker" id="routeMarker" aria-hidden="true">
-    <svg class="ic-bus" viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="24" rx="6" fill="#ff5a4e"/><rect x="7" y="9" width="34" height="10" rx="5" fill="#f6f8fa"/><rect x="11" y="12" width="7" height="6" rx="1.5" fill="#9fd0e8"/><rect x="20" y="12" width="7" height="6" rx="1.5" fill="#9fd0e8"/><rect x="29" y="12" width="7" height="6" rx="1.5" fill="#9fd0e8"/><rect x="7" y="26" width="34" height="3.5" fill="#ffd23e"/><circle cx="15" cy="36" r="4.5" fill="#dbe5f0"/><circle cx="33" cy="36" r="4.5" fill="#dbe5f0"/></svg>
+    <svg class="ic-van" viewBox="0 0 48 48"><path d="M6 34V16a5 5 0 0 1 5-5h18l9 8a6 6 0 0 1 2 4v11Z" fill="#f6f8fa"/><rect x="10" y="15" width="7" height="7" rx="1.5" fill="#9fd0e8"/><rect x="19" y="15" width="7" height="7" rx="1.5" fill="#9fd0e8"/><path d="M30 15l6.5 6H30Z" fill="#7fb8d8"/><rect x="6" y="27" width="34" height="3.5" fill="#ff5a4e"/><circle cx="14" cy="36" r="4.5" fill="#dbe5f0"/><circle cx="34" cy="36" r="4.5" fill="#dbe5f0"/></svg>
     <svg class="ic-train" viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="28" rx="7" fill="#2f7fe0"/><rect x="15" y="11" width="18" height="11" rx="3" fill="#dff1ff"/><rect x="10" y="26" width="28" height="4" fill="#ffd23e"/><circle cx="17" cy="38" r="3.4" fill="#dbe5f0"/><circle cx="31" cy="38" r="3.4" fill="#dbe5f0"/><path d="M14 44l6-4M34 44l-6-4" stroke="#97a7bc" stroke-width="2.4" stroke-linecap="round"/></svg>
   </div>
 
@@ -294,34 +294,35 @@ footer p{margin:0 auto;max-width:88ch}
     <p>Berangkat menjelang siang, tiba masih sore. Malam pertama untuk istirahat penuh.</p>
   </section>
 
-  <button type="button" class="stop left" data-detail="bus" aria-expanded="false" aria-haspopup="dialog" style="--glow:rgba(255,90,78,.20)">
+  <button type="button" class="stop left" data-detail="shuttle" aria-expanded="false" aria-haspopup="dialog" style="--glow:rgba(255,90,78,.20)">
     <span class="node red" aria-hidden="true"></span>
     <span class="landmark" aria-hidden="true">
       <svg viewBox="0 0 340 230">
         <ellipse cx="170" cy="202" rx="138" ry="16" fill="#0d1a2c"/>
         <rect x="36" y="196" width="268" height="7" rx="3.5" fill="#1d2d45"/>
         <rect x="52" y="196" width="34" height="7" fill="#ffd23e" opacity=".8"/><rect x="118" y="196" width="34" height="7" fill="#ffd23e" opacity=".8"/><rect x="184" y="196" width="34" height="7" fill="#ffd23e" opacity=".8"/><rect x="250" y="196" width="34" height="7" fill="#ffd23e" opacity=".8"/>
-        <rect x="278" y="34" width="7" height="120" rx="3" fill="#42597a"/>
-        <rect x="240" y="22" width="84" height="40" rx="10" fill="#12233c" stroke="#2a3f5e" stroke-width="2"/>
-        <text x="282" y="40" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="13" font-weight="800" fill="#f4f7fb">TERMINAL</text>
-        <text x="282" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="700" fill="#35e07a">BANJAR</text>
-        <rect x="34" y="76" width="238" height="86" rx="20" fill="#e63b2e"/>
-        <path d="M34 96a20 20 0 0 1 20-20h198a20 20 0 0 1 20 20v8H34Z" fill="#f6f8fa"/>
-        <rect x="48" y="86" width="34" height="24" rx="5" fill="#9fd0e8"/><rect x="90" y="86" width="34" height="24" rx="5" fill="#9fd0e8"/>
-        <rect x="132" y="86" width="34" height="24" rx="5" fill="#9fd0e8"/><rect x="174" y="86" width="34" height="24" rx="5" fill="#9fd0e8"/>
-        <path d="M218 86h30a14 14 0 0 1 14 14v10h-44Z" fill="#7fb8d8"/>
-        <rect x="34" y="132" width="238" height="10" fill="#ffd23e"/>
-        <rect x="48" y="148" width="52" height="7" rx="3.5" fill="#fff" opacity=".55"/>
-        <circle cx="82" cy="170" r="21" fill="#141e2c"/><circle cx="82" cy="170" r="10" fill="#cfd8e0"/><circle cx="82" cy="170" r="4" fill="#5b718c"/>
-        <circle cx="222" cy="170" r="21" fill="#141e2c"/><circle cx="222" cy="170" r="10" fill="#cfd8e0"/><circle cx="222" cy="170" r="4" fill="#5b718c"/>
-        <circle cx="262" cy="124" r="6" fill="#ffe9a3"/>
+        <rect x="284" y="34" width="7" height="130" rx="3" fill="#42597a"/>
+        <rect x="238" y="22" width="90" height="40" rx="10" fill="#12233c" stroke="#2a3f5e" stroke-width="2"/>
+        <text x="283" y="40" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="13" font-weight="800" fill="#f4f7fb">ARAGON</text>
+        <text x="283" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="700" fill="#35e07a">SHUTTLE</text>
+        <path d="M38 162V94a20 20 0 0 1 20-20h146l46 36a24 24 0 0 1 9 19v33Z" fill="#f6f8fa"/>
+        <rect x="54" y="88" width="38" height="27" rx="5" fill="#9fd0e8"/>
+        <rect x="100" y="88" width="38" height="27" rx="5" fill="#9fd0e8"/>
+        <rect x="146" y="88" width="38" height="27" rx="5" fill="#9fd0e8"/>
+        <path d="M196 88l40 27h-40Z" fill="#7fb8d8"/>
+        <rect x="142" y="84" width="50" height="78" rx="6" fill="none" stroke="#c3cedb" stroke-width="3"/>
+        <rect x="38" y="132" width="221" height="11" fill="#e63b2e"/>
+        <rect x="54" y="150" width="52" height="7" rx="3.5" fill="#8fa3ba" opacity=".7"/>
+        <circle cx="84" cy="170" r="21" fill="#141e2c"/><circle cx="84" cy="170" r="10" fill="#cfd8e0"/><circle cx="84" cy="170" r="4" fill="#5b718c"/>
+        <circle cx="216" cy="170" r="21" fill="#141e2c"/><circle cx="216" cy="170" r="10" fill="#cfd8e0"/><circle cx="216" cy="170" r="4" fill="#5b718c"/>
+        <circle cx="252" cy="124" r="6" fill="#ffe9a3"/>
       </svg>
     </span>
-    <span class="place-label"><b>Terminal Bus Banjar</b><span>Banjar · titik berangkat</span></span>
-    <span class="stop-meta">SENIN 28 DES · 11.00 → 14.45 · BUS</span>
-    <span class="stop-title">Bus Banjar → Purwokerto</span>
-    <span class="stop-desc"><b>Sinar Jaya Executive (DMI) 2+2</b> ke Terminal Bulupitu, 3j 45m. Tiba masih sore, malamnya istirahat penuh.</span>
-    <span class="stop-foot"><span class="price-chip">Rp270.000 · 3 orang</span><span class="go">Lihat detail →</span></span>
+    <span class="place-label"><b>Aragon Shuttle — Purwaharja</b><span>Banjar · titik berangkat mini bus</span></span>
+    <span class="stop-meta">SENIN 28 DES · 11.30 → 14.30 · MINI BUS</span>
+    <span class="stop-title">Mini Bus Banjar → Purwokerto</span>
+    <span class="stop-desc"><b>Aragon Shuttle (Shuttle 1+1)</b> dari Purwaharja ke Purwokerto Utara, 3 jam. Tiba masih sore, malamnya istirahat penuh.</span>
+    <span class="stop-foot"><span class="price-chip">Rp280.000 · 3 orang</span><span class="go">Lihat detail →</span></span>
   </button>
 
   <button type="button" class="stop right" data-detail="hotel-pwt" aria-expanded="false" aria-haspopup="dialog" style="--glow:rgba(255,178,36,.16)">
@@ -524,17 +525,17 @@ footer p{margin:0 auto;max-width:88ch}
     <p>Tiga hari, empat kota, dua wisata untuk 2 dewasa + 1 anak 3 tahun — tanpa satu pun keberangkatan subuh. Semua masih rencana dan belum dibooking.</p>
     <div class="budget">
       <div class="brow"><span><b style="color:var(--ink)">Transport — 2 dewasa + 1 anak 3 tahun</b></span><b></b></div>
-      <div class="brow sub"><span>Bus Sinar Jaya · Rp90.000 × 3</span><b>Rp270.000</b></div>
+      <div class="brow sub"><span>Mini bus Aragon Shuttle · total tiket bertiga</span><b>Rp280.000</b></div>
       <div class="brow sub"><span>KA Jaka Tingkir (298) Purwokerto → Purwosari · Rp241.000 × 3</span><b>Rp723.000</b></div>
       <div class="brow sub"><span>KA 233 Solo → Semarang · Rp66.000 × 3</span><b>Rp198.000</b></div>
-      <div class="brow total"><span>Subtotal transport (Rp397.000/orang)</span><b>Rp1.191.000</b></div>
+      <div class="brow total"><span>Subtotal transport</span><b>Rp1.201.000</b></div>
       <div class="brow"><span><b style="color:var(--ink)">Tiket wisata</b></span><b></b></div>
       <div class="brow sub"><span>The Nice Playland · ±Rp25.000 × 3</span><b>± Rp75.000</b></div>
       <div class="brow sub"><span>Tahir Solo Museum · dewasa Rp50.000 × 2</span><b>Rp100.000</b></div>
       <div class="brow sub"><span>Tahir Solo Museum · anak 3 tahun Rp30.000 × 1</span><b>Rp30.000</b></div>
       <div class="brow total"><span>Subtotal wisata</span><b>Rp205.000</b></div>
-      <div class="brow grand"><span>Total transport + wisata</span><b>Rp1.396.000</b></div>
-      <p class="budget-note">Untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. <b>KAI:</b> anak 3 tahun ke atas wajib tiket sendiri tarif dewasa + kursi sendiri — yang gratis hanya infant di bawah 3 tahun bila dipangku, jadi anak di perjalanan ini bayar penuh di kedua kereta. Bus dihitung anak 1 kursi sendiri (asumsi, cek ke operator). Museum: gratis hanya di bawah 3 tahun, jadi anak tepat 3 tahun bayar Rp30.000.</p>
+      <div class="brow grand"><span>Total transport + wisata</span><b>Rp1.406.000</b></div>
+      <p class="budget-note">Untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. <b>KAI:</b> anak 3 tahun ke atas wajib tiket sendiri tarif dewasa + kursi sendiri — yang gratis hanya infant di bawah 3 tahun bila dipangku, jadi anak di perjalanan ini bayar penuh di kedua kereta. Mini bus dihitung total Rp280.000 untuk bertiga sesuai tiketnya (harga tampil Rp90.000/orang). Museum: gratis hanya di bawah 3 tahun, jadi anak tepat 3 tahun bayar Rp30.000.</p>
       <p class="budget-note">Belum termasuk: hotel 2 malam (masih blank/belum dipilih), makan, transport lokal/taksi online, dan oleh-oleh.</p>
     </div>
     <button type="button" class="cta" data-open="ringkasan">Lihat ringkasan &amp; catatan penting</button>
@@ -558,14 +559,14 @@ footer p{margin:0 auto;max-width:88ch}
 <script>
 (function(){
   var DETAILS = {
-    "bus": {
-      kicker:"Hari 1 · Senin 28 Des · Bus — pilihan rekomendasi",
-      title:"Sinar Jaya Executive (DMI) 2+2",
-      desc:"Berangkat menjelang siang dan tiba masih sore, jadi malam pertama bisa dipakai istirahat penuh. Playland disimpan untuk besok pagi saat badan segar. Sampai hotel ±15.30 untuk check-in, makan malam santai, tidur lebih awal.",
-      leg:{from:"11.00",fromPlace:"Terminal Bus Banjar",to:"14.45",toPlace:"Terminal Bulupitu, Purwokerto",dur:"3j 45m"},
-      chips:[["★ Rating 4.4","good"],["41 dari 43 kursi tersisa*",""],["Tiba masih sore",""]],
-      alt:"<b>Hitungan keluarga:</b> Rp90.000 × 3 = <b>Rp270.000</b>, dengan asumsi anak 3 tahun mengambil <b>1 kursi sendiri</b> — asumsi ini perlu dicek ke operator bus.<br><br><b>Alternatif yang tidak direkomendasikan:</b> Aragon Shuttle 23.30 dari Purwaharja → 02.30 Purwokerto Utara (Rp90.000). Harganya sama, tapi sampai tengah malam — besoknya ke Playland jadi kurang segar.",
-      price:"Rp270.000", priceLabel:"3 orang · Rp90.000/orang"
+    "shuttle": {
+      kicker:"Hari 1 · Senin 28 Des · Mini bus / shuttle",
+      title:"Aragon Shuttle — Shuttle 1+1",
+      desc:"Tidak jadi pakai bus besar — diganti mini bus ini. Berangkat menjelang siang dan tiba masih sore, jadi malam pertama bisa dipakai istirahat penuh. Playland disimpan untuk besok pagi saat badan segar. Sampai hotel ±15.30 untuk check-in, makan malam santai, tidur lebih awal.",
+      leg:{from:"11.30",fromPlace:"Purwaharja, Banjar",to:"14.30",toPlace:"Purwokerto Utara",dur:"3 jam"},
+      chips:[["★ Rating 4,3","good"],["Shuttle 1+1",""],["Sisa 3 dari 8 kursi*","bad"],["Tiba 14.30, masih sore",""]],
+      alt:"<b>Hitungan keluarga:</b> harga tampil <b>Rp90.000/orang</b>, dan total tiket leg ini <b>Rp280.000 untuk 2 dewasa + 1 anak 3 tahun</b> — angka Rp280.000 itu yang masuk budget.<br><br>*Sisa kursi <b>3 dari 8</b> saat screenshot diambil — pas untuk bertiga, jadi jangan ditunda kalau memang mau keberangkatan 11.30 ini.",
+      price:"Rp280.000", priceLabel:"total bertiga · tampil Rp90.000/orang"
     },
     "hotel-pwt": {
       kicker:"Hari 1 · Hotel Purwokerto · 1 malam, 28–29 Des",
@@ -626,12 +627,12 @@ footer p{margin:0 auto;max-width:88ch}
     "ringkasan": {
       kicker:"Ringkasan · 28–30 Des 2026 · 3 hari 2 malam",
       title:"Rute & Budget",
-      desc:"<b>Banjar → Purwokerto → Solo → Semarang</b> untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. Anak 3 tahun bayar penuh di kedua kereta (kebijakan KAI: 3 tahun ke atas tiket sendiri tarif dewasa + kursi sendiri; gratis hanya infant &lt;3 tahun bila dipangku), 1 kursi sendiri di bus (asumsi, cek ke operator), dan tiket anak Rp30.000 di museum (gratis hanya &lt;3 tahun). Semua masih rencana dan <b>belum dibooking</b>.",
+      desc:"<b>Banjar → Purwokerto → Solo → Semarang</b> untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. Anak 3 tahun bayar penuh di kedua kereta (kebijakan KAI: 3 tahun ke atas tiket sendiri tarif dewasa + kursi sendiri; gratis hanya infant &lt;3 tahun bila dipangku), total tiket mini bus Rp280.000 untuk bertiga, dan tiket anak Rp30.000 di museum (gratis hanya &lt;3 tahun). Semua masih rencana dan <b>belum dibooking</b>.",
       rows:[
-        ["Bus Sinar Jaya · Rp90.000 × 3","Rp270.000"],
+        ["Mini bus Aragon Shuttle · total tiket bertiga","Rp280.000"],
         ["KA Jaka Tingkir (298) Purwokerto → Purwosari · Rp241.000 × 3","Rp723.000"],
         ["KA 233 Solo → Semarang · Rp66.000 × 3","Rp198.000"],
-        ["Subtotal transport (Rp397.000/orang)","Rp1.191.000","total"],
+        ["Subtotal transport","Rp1.201.000","total"],
         ["The Nice Playland · ±Rp25.000 × 3","± Rp75.000"],
         ["Tahir Solo Museum · dewasa Rp50.000 × 2","Rp100.000"],
         ["Tahir Solo Museum · anak 3 thn Rp30.000 × 1","Rp30.000"],
@@ -639,7 +640,7 @@ footer p{margin:0 auto;max-width:88ch}
         ["Hotel Purwokerto + Solo (2 malam)","belum dipilih"]
       ],
       alt:"<b>Belum termasuk:</b> hotel 2 malam (masih blank), makan, transport lokal/taksi online, dan oleh-oleh.<br><br><b>Catatan penting:</b> 29 Des checkout &amp; titip koper sebelum Playland 09.00–11.30, di Stasiun Purwokerto ±12.45 · tiba Purwosari 16.57, check-in ±17.30, tidak perlu late check-in · besoknya ke Semarang berangkat dari Solo Balapan · museum tutup Senin (kunjunganmu Rabu, aman) · harga &amp; kursi bisa berubah di musim Nataru.",
-      price:"Rp1.396.000", priceLabel:"transport + wisata · 2 dewasa + 1 anak 3 tahun"
+      price:"Rp1.406.000", priceLabel:"transport + wisata · 2 dewasa + 1 anak 3 tahun"
     }
   };
 
@@ -754,7 +755,7 @@ footer p{margin:0 auto;max-width:88ch}
   }
 
   /* Garis rute terisi + kendaraan berjalan mengikuti scroll, dihaluskan
-     dengan lerp (easing) supaya tidak patah-patah. Bus berubah jadi kereta
+     dengan lerp (easing) supaya tidak patah-patah. Mini bus berubah jadi kereta
      tepat saat marker mencapai leg KA 298. */
   var journey = document.getElementById('journey');
   var svg = document.getElementById('routeSvg');
