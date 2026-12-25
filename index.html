@@ -167,6 +167,43 @@ h1 .accent{color:var(--green)}
 .brow.grand b{font-family:inherit;color:var(--green);font-size:1.45rem;font-weight:800}
 .budget-note{color:var(--muted);font-size:.86rem;margin:12px 2px 0;text-align:left}
 .budget-note b{color:var(--ink)}
+/* Baris Lain-lain: hanya label + total, rincian ada di popup */
+.brow-btn{width:100%;text-align:left;align-items:center;border-radius:14px;
+  margin:6px -10px 0;padding:13px 10px;width:calc(100% + 20px);
+  border:1px solid rgba(255,178,36,.4);background:rgba(255,178,36,.06);
+  transition:border-color .2s ease,background .2s ease}
+.brow-btn:hover{border-color:var(--amber);background:rgba(255,178,36,.11)}
+.brow-btn .ll-label{color:var(--ink);font-weight:800;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.brow-btn .ll-dot{width:9px;height:9px;border-radius:50%;background:var(--amber);flex:0 0 auto;
+  box-shadow:0 0 0 4px rgba(255,178,36,.15)}
+.brow-btn .ll-hint{color:var(--amber);font-size:.8rem;font-weight:700}
+.brow-btn>b{color:var(--amber);font-size:1rem}
+.detail .brow-btn{margin-left:0;margin-right:0;width:100%}
+
+/* Popup Lain-lain: grup per kategori, urut subtotal terbesar */
+.ll-summary{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  margin-top:18px;padding:16px 18px;border-radius:16px;
+  background:rgba(255,178,36,.07);border:1px solid rgba(255,178,36,.35)}
+.ll-summary .lbl{color:var(--muted);font-size:.85rem;font-weight:600}
+.ll-summary .big{font-size:1.55rem;font-weight:800;color:var(--amber);white-space:nowrap}
+.ll-group{margin-top:22px}
+.ll-head{display:flex;align-items:center;gap:9px}
+.ll-head .dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+.ll-head h4{margin:0;font-size:1rem;font-weight:800;flex:1;min-width:0}
+.ll-head .count{color:var(--muted2);font-size:.78rem;font-weight:600;white-space:nowrap}
+.ll-head .subtotal{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.92rem;white-space:nowrap}
+.ll-bar{height:6px;border-radius:99px;background:var(--panel2);margin-top:9px;overflow:hidden}
+.ll-bar i{display:block;height:100%;border-radius:99px}
+.ll-items{margin-top:6px}
+.ll-item{display:flex;justify-content:space-between;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line)}
+.ll-item:last-child{border-bottom:0}
+.ll-item .main{min-width:0}
+.ll-item .date{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:600;color:var(--muted2);letter-spacing:.04em}
+.ll-item .name{font-weight:700;font-size:.94rem;line-height:1.4;margin-top:2px}
+.ll-item .note{color:var(--muted);font-size:.83rem;line-height:1.5;margin-top:2px}
+.ll-item .tag{display:inline-block;margin-top:6px;font-size:.72rem;font-weight:700;color:var(--amber);
+  border:1px solid rgba(255,178,36,.5);border-radius:999px;padding:2px 9px}
+.ll-item .price{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.92rem;white-space:nowrap;padding-top:16px}
 .finish .cta{margin-top:22px;display:inline-block;background:var(--blue2);color:#fff;font-weight:800;
   padding:12px 26px;border-radius:999px;transition:background .2s ease,transform .2s ease}
 .finish .cta:hover{background:var(--blue);transform:translateY(-2px)}
@@ -289,7 +326,7 @@ footer p{margin:0 auto;max-width:88ch}
   <p class="route-names">Semarang<span class="arr">→</span>Banjar<span class="arr">→</span>Purwokerto<span class="arr">→</span>Solo<span class="arr">→</span>Semarang</p>
   <p class="sub">Satu jalur perjalanan menurun untuk <b>2 dewasa + 1 anak usia 3 tahun</b>: dibuka <b>Jumat 25 Des</b> dengan dua kereta <b>Semarang → Banjar</b> transit di Purwokerto, lalu Senin 28 Des road tour-nya jalan — mini bus, dua wisata, kereta ke Solo dan Semarang, penginapan <b>FujiLiving</b> di Purwokerto dan <b>RedDoorz</b> dekat Stasiun Solo Balapan. Ikuti garis rutenya dari atas sampai tiba di Semarang.</p>
   <div class="pills">
-    <span class="pill">2 dewasa + 1 anak 3 thn · Total sementara <b>±Rp2.530.000</b></span>
+    <span class="pill">2 dewasa + 1 anak 3 thn · Total sementara <b>±Rp2.671.000</b> (termasuk Lain-lain ±Rp141.000)</span>
     <span class="pill">Transport awal Semarang → Banjar <b>±Rp639.000</b> (estimasi harga normal) · 28–30 Des <b>Rp1.201.000</b></span>
     <span class="pill warn">Tiket kereta 25 Des sudah ada · 28–30 Des belum dibooking</span>
     <span class="pill">Penginapan Purwokerto: <b>FujiLiving Rp275.000/malam</b></span>
@@ -639,10 +676,14 @@ footer p{margin:0 auto;max-width:88ch}
       <div class="brow sub"><span>FujiLiving Kos Exclusive, Purwokerto · 1 malam 28–29 Des</span><b>Rp275.000</b></div>
       <div class="brow sub"><span>RedDoorz near Stasiun Solo Balapan 3 · 1 malam 29–30 Des</span><b>Rp210.000</b></div>
       <div class="brow total"><span>Subtotal penginapan</span><b>Rp485.000</b></div>
-      <div class="brow grand"><span>Total transport awal + transport 28–30 Des + wisata + penginapan</span><b>± Rp2.530.000</b></div>
+      <div class="brow total"><span>Subtotal rencana (transport + wisata + penginapan)</span><b>± Rp2.530.000</b></div>
+      <button type="button" class="brow brow-btn" data-open="lain-lain" aria-haspopup="dialog">
+        <span class="ll-label"><span class="ll-dot" aria-hidden="true"></span>Lain-lain <span class="ll-hint">Lihat rincian →</span></span><b>± Rp141.000</b>
+      </button>
+      <div class="brow grand"><span>Total keseluruhan</span><b>± Rp2.671.000</b></div>
       <p class="budget-note">Untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. <b>KAI:</b> anak 3 tahun ke atas wajib tiket sendiri tarif dewasa + kursi sendiri — yang gratis hanya infant di bawah 3 tahun bila dipangku, jadi anak di perjalanan ini bayar penuh di semua kereta. Mini bus dihitung total Rp280.000 untuk bertiga sesuai tiketnya (harga tampil Rp90.000/orang). Museum: gratis hanya di bawah 3 tahun, jadi anak tepat 3 tahun bayar Rp30.000.</p>
       <p class="budget-note">Harga transport awal 25 Des adalah <b>estimasi harga normal</b>: Kamandaka ekonomi ±Rp150.000/orang dan Serayu ekonomi PSO Rp63.000/orang, total ±Rp213.000/orang × 3 = ±Rp639.000.</p>
-      <p class="budget-note">Belum termasuk: makan, transport lokal/taksi online, dan oleh-oleh. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.</p>
+      <p class="budget-note"><b>Lain-lain</b> menampung pengeluaran di luar rencana — makan, transport lokal, oleh-oleh, dan sebagainya — dan akan bertambah selama liburan. Klik barisnya untuk rincian per kategori. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.</p>
     </div>
     <button type="button" class="cta" data-open="ringkasan">Lihat ringkasan &amp; catatan penting</button>
   </section>
@@ -665,6 +706,44 @@ footer p{margin:0 auto;max-width:88ch}
 
 <script>
 (function(){
+  /* ===== Pengeluaran Lain-lain =====
+     Tambah pengeluaran baru cukup dengan menambah satu objek ke "items"
+     kategori yang sesuai (tanggal ISO untuk sorting, harga angka rupiah).
+     Grup kosong tidak ditampilkan; grup diurutkan dari subtotal terbesar,
+     item di dalam grup dari tanggal paling awal. Total & subtotal dihitung
+     otomatis dari data ini — perbarui juga angka Lain-lain dan total
+     keseluruhan di rincian budget (finish) dan popup ringkasan. */
+  var LAIN_LAIN = [
+    { kategori:"Makan & minum", warna:"#ff7ab8", items:[
+      { tanggal:"2026-12-25", tanggalLabel:"25 Des 2026",
+        nama:"KFC Stasiun Tawang — Kombo Colonel Burger",
+        catatan:"Sudah termasuk pajak restoran 10%, sambil menunggu kereta.",
+        harga:56000 }
+    ]},
+    { kategori:"Transport lokal", warna:"#ffb224", items:[
+      { tanggal:"2026-12-25", tanggalLabel:"25 Des 2026",
+        nama:"Parkir inap motor Stasiun Semarang Tawang",
+        catatan:"Estimasi Rp17.000/hari × 5 hari, dibayar saat keluar 30 Des.",
+        harga:85000, estimasi:true, tag:"Estimasi · belum dibayar" }
+    ]},
+    { kategori:"Oleh-oleh", warna:"#35e07a", items:[] },
+    { kategori:"Lainnya", warna:"#4da3ff", items:[] }
+  ];
+  function rp(n){ return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function lainLainTotal(){
+    return LAIN_LAIN.reduce(function(s,g){
+      return s + g.items.reduce(function(a,i){ return a + i.harga; }, 0);
+    }, 0);
+  }
+  function lainLainAdaEstimasi(){
+    return LAIN_LAIN.some(function(g){
+      return g.items.some(function(i){ return i.estimasi; });
+    });
+  }
+  function lainLainPrice(){
+    return (lainLainAdaEstimasi() ? "± " : "") + rp(lainLainTotal());
+  }
+
   var DETAILS = {
     "shuttle": {
       kicker:"Hari 2 · Senin 28 Des · Mini bus / shuttle",
@@ -803,6 +882,14 @@ footer p{margin:0 auto;max-width:88ch}
       alt:"<b>Harga normal:</b> Serayu ekonomi PSO Purwokerto–Banjar Rp63.000/orang (tarif PSO jarak ≤332 km) × 3 = <b>Rp189.000</b>. Anak 3 tahun bayar penuh.<br><br><b>Total transport awal 25 Des:</b> Kamandaka ±Rp150.000 + Serayu Rp63.000 = ±Rp213.000/orang × 3 = <b>±Rp639.000</b> (estimasi harga normal).",
       price:"Rp189.000", priceLabel:"3 orang · Rp63.000/orang (PSO)"
     },
+    "lain-lain": {
+      kicker:"Pengeluaran di luar rencana · selama liburan",
+      title:"Lain-lain",
+      desc:"Pengeluaran lain-lain di luar budget rencana, dikelompokkan per kategori dan diurutkan dari subtotal terbesar. Item bertanda <b>estimasi</b> angkanya belum final. Daftar ini akan bertambah selama liburan.",
+      groups:LAIN_LAIN,
+      alt:"Total keseluruhan saat ini: subtotal rencana <b>±Rp2.530.000</b> + Lain-lain <b>±Rp141.000</b> = <b>±Rp2.671.000</b>.",
+      price:lainLainPrice(), priceLabel:"total Lain-lain sementara"
+    },
     "ringkasan": {
       kicker:"Ringkasan · 25 Des + 28–30 Des 2026",
       title:"Rute & Budget",
@@ -821,9 +908,12 @@ footer p{margin:0 auto;max-width:88ch}
         ["Subtotal wisata","Rp205.000","total"],
         ["FujiLiving Kos Exclusive, Purwokerto · 1 malam","Rp275.000"],
         ["RedDoorz near Stasiun Solo Balapan 3 · 1 malam","Rp210.000"],
+        ["Subtotal penginapan","Rp485.000","total"],
+        ["Subtotal rencana (transport + wisata + penginapan)","± Rp2.530.000","total"],
+        ["Lain-lain","± Rp141.000","lain"],
       ],
-      alt:"<b>Belum termasuk:</b> makan, transport lokal/taksi online, dan oleh-oleh. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.<br><br><b>Hari pertama, Jumat 25 Des:</b> KA Kamandaka 10.50 Semarang Tawang → 15.35 Purwokerto, transit 1 jam 10 menit, KA Serayu 16.45 → 19.11 Banjar; harganya estimasi harga normal ±Rp213.000/orang.<br><br><b>Catatan penting:</b> 29 Des checkout &amp; titip koper sebelum Playland 09.00–11.30, di Stasiun Purwokerto ±12.45 · tiba Purwosari 16.57, check-in ±17.30, tidak perlu late check-in · besoknya ke Semarang berangkat dari Solo Balapan · museum tutup Senin (kunjunganmu Rabu, aman) · harga &amp; kursi bisa berubah di musim Nataru.",
-      price:"± Rp2.530.000", priceLabel:"transport awal + transport 28–30 Des + wisata + penginapan"
+      alt:"<b>Lain-lain</b> menampung pengeluaran di luar rencana — makan, transport lokal, oleh-oleh, dan sebagainya — dan akan bertambah selama liburan; klik barisnya untuk rincian per kategori. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.<br><br><b>Hari pertama, Jumat 25 Des:</b> KA Kamandaka 10.50 Semarang Tawang → 15.35 Purwokerto, transit 1 jam 10 menit, KA Serayu 16.45 → 19.11 Banjar; harganya estimasi harga normal ±Rp213.000/orang.<br><br><b>Catatan penting:</b> 29 Des checkout &amp; titip koper sebelum Playland 09.00–11.30, di Stasiun Purwokerto ±12.45 · tiba Purwosari 16.57, check-in ±17.30, tidak perlu late check-in · besoknya ke Semarang berangkat dari Solo Balapan · museum tutup Senin (kunjunganmu Rabu, aman) · harga &amp; kursi bisa berubah di musim Nataru.",
+      price:"± Rp2.671.000", priceLabel:"total keseluruhan · rencana ±Rp2.530.000 + Lain-lain ±Rp141.000"
     }
   };
 
@@ -851,8 +941,45 @@ footer p{margin:0 auto;max-width:88ch}
     }
     if(d.rows){
       h += '<div style="margin-top:14px">' + d.rows.map(function(r){
+        if(r[2] === 'lain'){
+          return '<button type="button" class="brow brow-btn" data-open="lain-lain" aria-haspopup="dialog">'
+            + '<span class="ll-label"><span class="ll-dot" aria-hidden="true"></span>'+esc(r[0])
+            + ' <span class="ll-hint">Lihat rincian →</span></span><b>'+esc(r[1])+'</b></button>';
+        }
         return '<div class="brow'+(r[2]?' total':'')+'"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b></div>';
       }).join('') + '</div>';
+    }
+    if(d.groups){
+      var total = lainLainTotal();
+      var jumlahItem = d.groups.reduce(function(s,g){ return s + g.items.length; }, 0);
+      h += '<div class="ll-summary"><span class="lbl">Total Lain-lain · '+jumlahItem+' pengeluaran</span>'
+         + '<span class="big">'+esc(lainLainPrice())+'</span></div>';
+      var grupTampil = d.groups
+        .filter(function(g){ return g.items.length > 0; })
+        .map(function(g){
+          return { kategori:g.kategori, warna:g.warna,
+            subtotal:g.items.reduce(function(a,i){ return a + i.harga; }, 0),
+            items:g.items.slice().sort(function(a,b){ return a.tanggal < b.tanggal ? -1 : 1; }) };
+        })
+        .sort(function(a,b){ return b.subtotal - a.subtotal; });
+      h += grupTampil.map(function(g){
+        var persen = total > 0 ? Math.round(g.subtotal / total * 100) : 0;
+        var adaEstimasi = g.items.some(function(i){ return i.estimasi; });
+        return '<section class="ll-group">'
+          + '<div class="ll-head"><span class="dot" style="background:'+g.warna+'"></span>'
+          + '<h4>'+esc(g.kategori)+'</h4>'
+          + '<span class="count">'+g.items.length+' item · '+persen+'%</span>'
+          + '<span class="subtotal">'+(adaEstimasi?'± ':'')+rp(g.subtotal)+'</span></div>'
+          + '<div class="ll-bar" aria-hidden="true"><i style="width:'+persen+'%;background:'+g.warna+'"></i></div>'
+          + '<div class="ll-items">' + g.items.map(function(i){
+              return '<div class="ll-item"><div class="main">'
+                + '<div class="date">'+esc(i.tanggalLabel)+'</div>'
+                + '<div class="name">'+esc(i.nama)+'</div>'
+                + (i.catatan ? '<div class="note">'+esc(i.catatan)+'</div>' : '')
+                + (i.tag ? '<span class="tag">'+esc(i.tag)+'</span>' : '')
+                + '</div><div class="price">'+(i.estimasi?'± ':'')+rp(i.harga)+'</div></div>';
+            }).join('') + '</div></section>';
+      }).join('');
     }
     if(d.facts){
       h += '<div class="facts">' + d.facts.map(function(f){
@@ -894,6 +1021,11 @@ footer p{margin:0 auto;max-width:88ch}
     }
     scroll.innerHTML = h;
     scroll.scrollTop = 0;
+    /* Tombol di dalam popup (mis. baris Lain-lain di ringkasan) membuka
+       popup tujuannya, menggantikan isi popup yang sedang tampil. */
+    Array.prototype.forEach.call(scroll.querySelectorAll('[data-open]'), function(btn){
+      btn.addEventListener('click', function(){ open(btn.getAttribute('data-open'), btn); });
+    });
   }
 
   function setActive(id){
