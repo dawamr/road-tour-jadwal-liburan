@@ -326,7 +326,7 @@ footer p{margin:0 auto;max-width:88ch}
   <p class="route-names">Semarang<span class="arr">→</span>Banjar<span class="arr">→</span>Purwokerto<span class="arr">→</span>Solo<span class="arr">→</span>Semarang</p>
   <p class="sub">Satu jalur perjalanan menurun untuk <b>2 dewasa + 1 anak usia 3 tahun</b>: dibuka <b>Jumat 25 Des</b> dengan dua kereta <b>Semarang → Banjar</b> transit di Purwokerto, lalu Senin 28 Des road tour-nya jalan — mini bus, dua wisata, kereta ke Solo dan Semarang, penginapan <b>FujiLiving</b> di Purwokerto dan <b>RedDoorz</b> dekat Stasiun Solo Balapan. Ikuti garis rutenya dari atas sampai tiba di Semarang.</p>
   <div class="pills">
-    <span class="pill">2 dewasa + 1 anak 3 thn · Total sementara <b>±Rp3.777.500</b> (termasuk Lain-lain ±Rp1.247.500)</span>
+    <span class="pill">2 dewasa + 1 anak 3 thn · Total sementara <b>±Rp3.817.400</b> (termasuk Lain-lain ±Rp1.287.400)</span>
     <span class="pill">Transport awal Semarang → Banjar <b>±Rp639.000</b> (estimasi harga normal) · 28–30 Des <b>Rp1.201.000</b></span>
     <span class="pill warn">Tiket kereta 25 Des sudah ada · 28–30 Des belum dibooking</span>
     <span class="pill">Penginapan Purwokerto: <b>FujiLiving Rp275.000/malam</b></span>
@@ -678,9 +678,9 @@ footer p{margin:0 auto;max-width:88ch}
       <div class="brow total"><span>Subtotal penginapan</span><b>Rp485.000</b></div>
       <div class="brow total"><span>Subtotal rencana (transport + wisata + penginapan)</span><b>± Rp2.530.000</b></div>
       <button type="button" class="brow brow-btn" data-open="lain-lain" aria-haspopup="dialog">
-        <span class="ll-label"><span class="ll-dot" aria-hidden="true"></span>Lain-lain <span class="ll-hint">Lihat rincian →</span></span><b>± Rp1.247.500</b>
+        <span class="ll-label"><span class="ll-dot" aria-hidden="true"></span>Lain-lain <span class="ll-hint">Lihat rincian →</span></span><b>± Rp1.287.400</b>
       </button>
-      <div class="brow grand"><span>Total keseluruhan</span><b>± Rp3.777.500</b></div>
+      <div class="brow grand"><span>Total keseluruhan</span><b>± Rp3.817.400</b></div>
       <p class="budget-note">Untuk <b>2 dewasa + 1 anak usia 3 tahun</b>. <b>KAI:</b> anak 3 tahun ke atas wajib tiket sendiri tarif dewasa + kursi sendiri — yang gratis hanya infant di bawah 3 tahun bila dipangku, jadi anak di perjalanan ini bayar penuh di semua kereta. Mini bus dihitung total Rp280.000 untuk bertiga sesuai tiketnya (harga tampil Rp90.000/orang). Museum: gratis hanya di bawah 3 tahun, jadi anak tepat 3 tahun bayar Rp30.000.</p>
       <p class="budget-note">Harga transport awal 25 Des adalah <b>estimasi harga normal</b>: Kamandaka ekonomi ±Rp150.000/orang dan Serayu ekonomi PSO Rp63.000/orang, total ±Rp213.000/orang × 3 = ±Rp639.000.</p>
       <p class="budget-note"><b>Lain-lain</b> menampung pengeluaran di luar rencana — makan, transport lokal, oleh-oleh, dan sebagainya — dan akan bertambah selama liburan. Klik barisnya untuk rincian per kategori. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.</p>
@@ -739,7 +739,12 @@ footer p{margin:0 auto;max-width:88ch}
         nama:"Gift donuts",
         harga:200000 }
     ]},
-    { kategori:"Lainnya", warna:"#4da3ff", items:[] }
+    { kategori:"Lainnya", warna:"#4da3ff", items:[
+      { tanggal:"2026-12-27", tanggalLabel:"27 Des 2026",
+        nama:"Lainnya (QR)",
+        catatan:"Untuk apa sudah lupa, tapi termasuk pengeluaran liburan.",
+        harga:39900 }
+    ]}
   ];
   function rp(n){ return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
   function lainLainTotal(){
@@ -899,7 +904,7 @@ footer p{margin:0 auto;max-width:88ch}
       title:"Lain-lain",
       desc:"Pengeluaran lain-lain di luar budget rencana, dikelompokkan per kategori dan diurutkan dari subtotal terbesar. Item bertanda <b>estimasi</b> angkanya belum final. Daftar ini akan bertambah selama liburan.",
       groups:LAIN_LAIN,
-      alt:"Total keseluruhan saat ini: subtotal rencana <b>±Rp2.530.000</b> + Lain-lain <b>±Rp1.247.500</b> = <b>±Rp3.777.500</b>.",
+      alt:"Total keseluruhan saat ini: subtotal rencana <b>±Rp2.530.000</b> + Lain-lain <b>±Rp1.287.400</b> = <b>±Rp3.817.400</b>.",
       price:lainLainPrice(), priceLabel:"total Lain-lain sementara"
     },
     "ringkasan": {
@@ -922,10 +927,10 @@ footer p{margin:0 auto;max-width:88ch}
         ["RedDoorz near Stasiun Solo Balapan 3 · 1 malam","Rp210.000"],
         ["Subtotal penginapan","Rp485.000","total"],
         ["Subtotal rencana (transport + wisata + penginapan)","± Rp2.530.000","total"],
-        ["Lain-lain","± Rp1.247.500","lain"],
+        ["Lain-lain","± Rp1.287.400","lain"],
       ],
       alt:"<b>Lain-lain</b> menampung pengeluaran di luar rencana — makan, transport lokal, oleh-oleh, dan sebagainya — dan akan bertambah selama liburan; klik barisnya untuk rincian per kategori. FujiLiving dan RedDoorz adalah pilihan penginapanmu — belum tentu sudah dibooking/dibayar.<br><br><b>Hari pertama, Jumat 25 Des:</b> KA Kamandaka 10.50 Semarang Tawang → 15.35 Purwokerto, transit 1 jam 10 menit, KA Serayu 16.45 → 19.11 Banjar; harganya estimasi harga normal ±Rp213.000/orang.<br><br><b>Catatan penting:</b> 29 Des checkout &amp; titip koper sebelum Playland 09.00–11.30, di Stasiun Purwokerto ±12.45 · tiba Purwosari 16.57, check-in ±17.30, tidak perlu late check-in · besoknya ke Semarang berangkat dari Solo Balapan · museum tutup Senin (kunjunganmu Rabu, aman) · harga &amp; kursi bisa berubah di musim Nataru.",
-      price:"± Rp3.777.500", priceLabel:"total keseluruhan · rencana ±Rp2.530.000 + Lain-lain ±Rp1.247.500"
+      price:"± Rp3.817.400", priceLabel:"total keseluruhan · rencana ±Rp2.530.000 + Lain-lain ±Rp1.287.400"
     }
   };
 
